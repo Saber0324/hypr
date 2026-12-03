@@ -72,6 +72,10 @@ hl.bind(
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, description = "Drags the window" })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true, description = "Resizes the window" })
 
+-- Move through windows
+hl.bind("ALT + Tab", hl.dsp.window.cycle_next())
+hl.bind(mainMod .. " + Tab", hl.dsp.exec_cmd("noctalia msg window-switcher"))
+
 -- 2. Applications.
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(vars.fileManager), { description = "Opens the file manager" })
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(vars.code), { description = "Opens the text editor" })

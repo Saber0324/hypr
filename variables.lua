@@ -3,7 +3,7 @@ return {
 	---- MY PROGRAMS ----
 	---------------------
 
-	terminal = "ghostty",
+	terminal = "kitty",
 	fileManager = "nautilus",
 	menu = "noctalia msg panel-toggle launcher",
 	clipboard = "noctalia msg panel-toggle clipboard",
